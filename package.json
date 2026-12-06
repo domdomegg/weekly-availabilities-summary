@@ -29,7 +29,7 @@
     "@types/node": "^20.12.7",
     "eslint": "^9.0.0",
     "eslint-config-domdomegg": "^2.0.9",
-    "shx": "^0.3.4",
+    "shx": "^0.4.0",
     "tsconfig-domdomegg": "^1.0.0",
     "typescript": "^5.4.4",
     "vitest": "^4.1.12"
